@@ -59,7 +59,8 @@ Liquidity regimes are defined separately for each ETF using volume quartiles. Vo
 | High-yield bonds | Low | 903 | 0.1574% | 0.4625% |
 | High-yield bonds | High | 901 | 0.1088% | 0.1722% |
 
-**Result:** the volume effect is heterogeneous. Deviation increases with volume for U.S. and emerging-market equities, while it decreases for bonds: **0.2503% → 0.0618%** for SPIB and **0.4625% → 0.1722%** for SPHY.
+**Result:** the volume effect is heterogeneous. Deviation increases with volume for U.S. and emerging-market equities, while it decreases for bonds: **0.2503% → 0.0618%** for SPIB and **0.4625% → 0.1722%** for SPHY. 
+This suggests that high volume in equities reflects intense trading and directional positioning around market movements, amplifying deviations, whereas in bonds it is more likely to support arbitrage and price efficiency, thereby reducing them.
 
 ### 4. Correction during the following session
 

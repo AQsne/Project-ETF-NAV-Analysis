@@ -85,4 +85,4 @@ Deviations between NAV and market price remain small for SPY, but become larger 
 - Prices and volumes: [Yahoo Finance](https://finance.yahoo.com/)
 - Volatility: VIX index downloaded through Yahoo Finance
 
-The NAV and closing price may correspond to different timestamps or valuation conventions. Volume is an imperfect proxy for liquidity, and the analysis describes associations without establishing causality.
+The NAV and closing price may correspond to different timestamps or valuation conventions. Volume is an imperfect proxy for liquidity, as the VIX is for overall market volatility. The analysis describes associations without establishing causality.
